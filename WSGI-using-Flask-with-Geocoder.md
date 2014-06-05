@@ -2,12 +2,12 @@
 
 ## Setting up Flask
 
-How to use Geocoder with a WSGI like Flask
+How to use Geocoder with a WSGI like Flask using JSON with UTF-8 encoding.
 
 For more documentation on [Flask](http://flask.pocoo.org/)
 
 ```python
-from flask import Flask, jsonify
+from flask import Flask, json, Response
 import geocoder
 
 app = Flask(__name__)
@@ -15,10 +15,10 @@ app = Flask(__name__)
 @app.route('/geocoder/<location>', methods=['POST','GET'])
 def geocode(location):
     g = geocoder.google(location)
-    resp = jsonify(g.json)
-    resp.status_code = 200
-    resp.mimetype = 'application/json; charset=UTF-8'
-    return resp
+    resp = json.dumps(g.json, ensure_ascii=False, indent=' '*4)
+    mimetype = "application/json; charset=UTF-8"
+
+    return Response(response=resp, status=200, mimetype=mimetype)
 
 if __name__ == "__main__":
     app.run()
