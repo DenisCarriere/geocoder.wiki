@@ -28,34 +28,37 @@ if __name__ == "__main__":
 
 Now you can few the results in your web browser by placing the location in the url like so:
 ```
-http://127.0.0.1:5000/geocoder/Ottawa
+http://127.0.0.1:5000/geocoder/Orleans Ottawa
 ```
 
 ## Your JSON results
 
 ```json
 {
-  "address": "Ottawa, ON, Canada", 
+  "address": "Orléans, Ottawa, ON K1C, Canada",
   "bbox": {
     "northeast": {
-      "lat": 45.5375801, 
-      "lng": -75.2465979
-    }, 
+      "lat": 45.4740329,
+      "lng": -75.52648549999999
+    },
     "southwest": {
-      "lat": 44.962733, 
-      "lng": -76.3539158
+      "lat": 45.458382,
+      "lng": -75.55850029999999
     }
-  }, 
-  "country": "CA", 
-  "division": "Ottawa Division", 
-  "lat": 45.4215296, 
-  "lng": -75.69719309999999, 
-  "locality": "Ottawa", 
-  "location": "Ottawa", 
-  "ok": true, 
-  "provider": "Google", 
-  "quality": "APPROXIMATE", 
-  "state": "ON", 
-  "status": "OK"
+  },
+  "country": "CA",
+  "county": "Ottawa Division",
+  "lat": 45.46620799999999,
+  "lng": -75.5424929,
+  "locality": "Ottawa",
+  "location": "Orleans, Ottawa",
+  "neighborhood": "Orléans",
+  "ok": true,
+  "postal": "K1C",
+  "provider": "Google",
+  "quality": "APPROXIMATE",
+  "state": "ON",
+  "status": "OK",
+  "sublocality": "Gloucester"
 }
 ```
