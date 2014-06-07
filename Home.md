@@ -1,4 +1,4 @@
-# Geocoder Documentation
+# Documentation
 
 Please look at the following pages on the wiki for more information about a certain topic.
 
