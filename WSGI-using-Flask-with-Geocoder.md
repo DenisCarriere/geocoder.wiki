@@ -15,7 +15,7 @@ app = Flask(__name__)
 @app.route('/geocoder/<location>', methods=['POST','GET'])
 def geocode(location):
     g = geocoder.google(location)
-    resp = json.dumps(g.json, ensure_ascii=False, indent=' '*4)
+    resp = json.dumps(g.json, ensure_ascii=False, indent=4)
     mimetype = "application/json; charset=UTF-8"
 
     return Response(response=resp, status=200, mimetype=mimetype)
