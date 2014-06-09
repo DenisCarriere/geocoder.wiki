@@ -86,7 +86,8 @@ key=AtnSnX1rEHr3yTUGC3EHkD6Qi3NNB-PABa_F9F8zvLxxvt8A7aYdiG3bGM_PorOq&maxResults=
         "ok": true,
         "locality": "Ottawa",
         "url": "http://dev.virtualearth.net/REST/v1/Locations?
-q=Ottawa%2C+ON&key=AtnSnX1rEHr3yTUGC3EHkD6Qi3NNB-PABa_F9F8zvLxxvt8A7aYdiG3bGM_PorOq&maxResults=1",
+q=Ottawa%2C+ON&key=AtnSnX1rEHr3yTUGC3EHkD6Qi3NNB-
+PABa_F9F8zvLxxvt8A7aYdiG3bGM_PorOq&maxResults=1",
         "country": "Canada",
         "provider": "Bing",
         "state": "ON",
