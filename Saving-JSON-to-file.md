@@ -1,4 +1,4 @@
-# Saving Geocoder JSON to local file
+# Saving JSON to file
 
 ## The Simple way
 
