@@ -4,6 +4,7 @@ Elevation tool will return the Mean Sea Level in meters based
 on Lat & Lng inputs or an address using Google's elevation API.
 
 ```python
+>>> import geocoder
 >>> latlng = (45.4215296, -75.6971931)
 >>> g = geocoder.elevation(latlng)
 #OR
