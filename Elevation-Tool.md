@@ -1,6 +1,6 @@
 # Elevation Tool
 
-Elevation tool will return the Mean Sea Level in meters based
+Elevation tool will return the Mean elevation above Sea Level in meters based
 on Lat & Lng inputs or an address using Google's elevation API.
 
 ```python
