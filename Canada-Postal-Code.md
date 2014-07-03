@@ -1,4 +1,4 @@
-## Canada Postal
+## Canada Postal Code
 Retrieves geocoding data from Canada Post's data using the Address Complete API.
 
 **GEO Warning** Canada Post data does not contain any coordinates (Lat/Lng).
