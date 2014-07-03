@@ -1,4 +1,4 @@
-## Time Zone Tool
+## Time Zone
 
 Timezone tool will retrieve the zone & offset of a desired location
 using Google's Time Zone API.
