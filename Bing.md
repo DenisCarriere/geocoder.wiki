@@ -44,19 +44,19 @@ Using Geocoder you can retrieve Bing's geocoded data from Bing Maps REST Service
 * Parameter [maxResults]: 1
 
 ## JSON Attributes
-* Status: OK
-* Status_Description: OK
-* Locality: Ottawa
-* Country: Canada
-* Route: 453 Booth St
-* Provider: Bing
-* State: ON
-* Location: 453 Booth st, Ottawa, ON
-* Address: 453 Booth St, Ottawa, ON K1R 7K9, Canada
-* Lat: 45.4048309
-* Lng: -75.7077637
-* Postal: K1R 7K9
-* Quality: Address
+* status: OK
+* locality: Ottawa
+* country: Canada
+* route: 453 Booth St
+* provider: Bing
+* state: ON
+* bbox: {'northeast': {'lat': 45.4060543, 'lng': -75.7058726}, 'southwest': {'lat': 45.403806, 'lng': -75.7090749}}
+* address: 453 Booth St, Ottawa, ON K1R 7K9, Canada
+* lat: 45.4048309
+* lng: -75.7077637
+* postal: K1R 7K9
+* quality: Address
+* location: 453 Booth st, Ottawa, ON
 
 ## References
 * [GitHub Repo](https://github.com/DenisCarriere/geocoder)
