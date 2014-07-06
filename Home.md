@@ -12,7 +12,7 @@ A place to get you started on how to use this module and set up your work statio
 ```bash
 pip install geocoder
 ```
-## Providers
+## Core
 
 ### Basic Usage
 ```python
