@@ -30,6 +30,10 @@ Using Geocoder you can retrieve MapQuest's geocoded data from Geocoding Service.
 * state
 * status
 
+## Parameters
+
+* :param location: Your search location you want geocoded.
+
 ## References
 
 * [GitHub Repo](https://github.com/DenisCarriere/geocoder)
@@ -81,7 +85,7 @@ Using Geocoder you can retrieve MapQuest's geocoded data from Geocoding Service.
 * couponUrl: None
 * latLng-lng: -75.707733
 * inputQuery-bestFitIndex: None
-* UUID: a446e7fa-b7df-4933-913c-8edf353b3670
+* UUID: 50e0d003-fb16-4fd1-9646-cb6c2d620881
 * inputQuery-displayQuery: 
 * name: None
 * address-regionLong: Ontario
