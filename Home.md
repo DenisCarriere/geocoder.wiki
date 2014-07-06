@@ -2,8 +2,6 @@
 
 Please look at the following pages on the wiki for more information about a certain topic.
 
-The Wiki is divided into 3 parts
-
 ## QuickStart
 
 A place to get you started on how to use this module and set up your work station.
@@ -12,8 +10,6 @@ A place to get you started on how to use this module and set up your work statio
 ```bash
 pip install geocoder
 ```
-## Core
-
 ### Basic Usage
 ```python
 >>> import geocoder
@@ -39,7 +35,7 @@ Here is a list of providers that are available for use with **FREE** or limited 
 
 - **[Geocoder.ca](https://github.com/DenisCarriere/geocoder/wiki/Geocoder.ca)**
 
-## Extras
+### Extras
 
 The fun extra stuff I added to enjoy some cool features the web has to offer.
 
