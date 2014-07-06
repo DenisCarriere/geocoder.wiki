@@ -39,7 +39,7 @@ Using Geocoder you can retrieve Reverse's geocoded data from Google Geocoding AP
 ## Parameters
 
 * :param ``location``: Your search location you want geocoded.
-* :param ``location``: (required) must be specified as [lat, lng].
+* :param ``short_name``: (optional) if ``False`` will retrieve the results with Long names.
 
 ## References
 
