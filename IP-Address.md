@@ -10,7 +10,7 @@ Using Geocoder you can retrieve Maxmind's geocoded data from MaxMind's GeoIP2.
 
 ```python
 >>> import geocoder
->>> g = geocoder.maxmind(<address>)
+>>> g = geocoder.ip(<IP Address>)
 >>> g.lat, g.lng
 45.413140 -75.656703
 ...
@@ -35,7 +35,7 @@ Using Geocoder you can retrieve Maxmind's geocoded data from MaxMind's GeoIP2.
 
 ## Parameters
 
-* :param location: Your search location you want geocoded.
+* :param location: Your search IP Address you want geocoded.
 * :param location: (optional) if left blank will return your current IP address's location.
 
 ## References
