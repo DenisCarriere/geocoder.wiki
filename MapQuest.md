@@ -32,7 +32,7 @@ Using Geocoder you can retrieve MapQuest's geocoded data from Geocoding Service.
 
 ## Parameters
 
-* :param location: Your search location you want geocoded.
+* :param ``location``: Your search location you want geocoded.
 
 ## References
 
