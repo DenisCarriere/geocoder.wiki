@@ -1,3 +1,52 @@
+# Reverse
+
+The term geocoding generally refers to translating a human-readable address into
+a location on a map. The process of doing the opposite, translating a location
+on the map into a human-readable address, is known as reverse geocoding.
+Using Geocoder you can retrieve Reverse's geocoded data from Google Geocoding API.
+
+## Python Example
+
+```python
+>>> import geocoder
+>>> g = geocoder.reverse(['lat','lng'])
+>>> g.address
+'453 Booth Street, Ottawa'
+...
+```
+
+## Geocoder Attributes
+
+* accuracy
+* address
+* bbox
+* country
+* county
+* lat
+* lng
+* locality
+* location
+* neighborhood
+* postal
+* provider
+* quality
+* route
+* state
+* status
+* street_number
+* sublocality
+
+## Parameters
+
+* :param ``location``: Your search location you want geocoded.
+* :param ``location``: (required) must be specified as [lat, lng].
+
+## References
+
+* [GitHub Repo](https://github.com/DenisCarriere/geocoder)
+* [GitHub Wiki](https://github.com/DenisCarriere/geocoder/wiki)
+* [Google Geocoding API](https://developers.google.com/maps/documentation/geocoding/)
+
 # Debug
 ## Connection
 * URL: [Reverse](https://maps.googleapis.com/maps/api/geocode/json?latlng=45.4049053%2C-75.7077965&sensor=false)
