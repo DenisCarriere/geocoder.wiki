@@ -19,7 +19,6 @@ Using Geocoder you can retrieve CanadaPost's geocoded data from Addres Complete 
 
 * address
 * country
-* country_code
 * key
 * locality
 * location
@@ -61,7 +60,6 @@ Using Geocoder you can retrieve CanadaPost's geocoded data from Addres Complete 
 * provider: CanadaPost
 * state: Ontario
 * location: 453 Booth Street, Ottawa
-* country_code: CAN
 * address: 453 Booth St
 * postal: K1R 7K9
 * quality: Residential
