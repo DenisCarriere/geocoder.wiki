@@ -6,7 +6,7 @@ Please look at the following pages on the wiki for more information about a cert
 
 A place to get you started on how to use this module and set up your work station.
 
-**Installation Process**
+**Install using Pip**
 ```bash
 pip install geocoder
 ```
