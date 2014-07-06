@@ -31,6 +31,8 @@ Here is a list of providers that are available for use with **FREE** or limited 
 
 - **[TomTom](https://github.com/DenisCarriere/geocoder/wiki/TomTom)**
 
+- **[Geonames](https://github.com/DenisCarriere/geocoder/wiki/Geonames)**
+
 - **[MapQuest](https://github.com/DenisCarriere/geocoder/wiki/MapQuest)**
 
 - **[Geocoder.ca](https://github.com/DenisCarriere/geocoder/wiki/Geocoder.ca)**
