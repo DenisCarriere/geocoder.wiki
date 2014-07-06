@@ -10,7 +10,7 @@ Using Geocoder you can retrieve Bing's geocoded data from Bing Maps REST Service
 
 ```python
 >>> import geocoder
->>> g = geocoder.bing(<address>)
+>>> g = geocoder.bing('<address>')
 >>> g.lat, g.lng
 45.413140 -75.656703
 ...
