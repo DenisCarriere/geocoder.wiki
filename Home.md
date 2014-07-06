@@ -39,6 +39,8 @@ Here is a list of providers that are available for use with **FREE** or limited 
 
 The fun extra stuff I added to enjoy some cool features the web has to offer.
 
+- **[Reverse Geocoding](https://github.com/DenisCarriere/geocoder/wiki/Reverse)**
+
 - **[IP Address](https://github.com/DenisCarriere/geocoder/wiki/IP Address)**
 
 - **[Elevation (Meters)](https://github.com/DenisCarriere/geocoder/wiki/Elevation)**
