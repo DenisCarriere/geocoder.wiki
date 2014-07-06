@@ -1,8 +1,7 @@
 # Nokia
 
 Send a request to the geocode endpoint to find an address using a combination of
-country, state, county, city, postal code, district, street and house number.
-
+country, state, county, city, postal code, district, street and house number. 
 Using Geocoder you can retrieve Nokia's geocoded data from HERE Geocoding REST API.
 
 ## Python Example
