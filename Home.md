@@ -14,13 +14,15 @@ pip install geocoder
 ```
 ## Core
 
-**Basic Usage**
+### Basic Usage
 ```python
 >>> import geocoder
 >>> g = geocoder.google(<address>)
 >>> g.lat, g.lng
 45.413140 -75.656703
 ```
+
+### Providers
 Here is a list of providers that are available for use with FREE/limited restrictions.
 
 - **[OSM](https://github.com/DenisCarriere/geocoder/wiki/OSM)**
