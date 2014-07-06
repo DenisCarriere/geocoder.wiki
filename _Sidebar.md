@@ -18,6 +18,8 @@
 
 - **[MapQuest](https://github.com/DenisCarriere/geocoder/wiki/MapQuest)**
 
+- **[Geolytica](https://github.com/DenisCarriere/geocoder/wiki/Geolytica)**
+
 ### Extras
 
 - **[IP Address](https://github.com/DenisCarriere/geocoder/wiki/IP Address)**
