@@ -4,7 +4,7 @@
 
 - **[Examples](https://github.com/DenisCarriere/geocoder/wiki/Examples)**
 
-### Core Providers
+### Core
 
 - **[OSM](https://github.com/DenisCarriere/geocoder/wiki/OSM)**
 
