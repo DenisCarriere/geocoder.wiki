@@ -14,8 +14,6 @@ pip install geocoder
 ```
 ## Core
 
-A compilation of providers that are available for FREE use with limited restrictions.
-
 **Basic Usage**
 ```python
 >>> import geocoder
@@ -23,6 +21,19 @@ A compilation of providers that are available for FREE use with limited restrict
 >>> g.lat, g.lng
 45.413140 -75.656703
 ```
+Here is a list of providers that are available for use with FREE/limited restrictions.
+
+- **[OSM](https://github.com/DenisCarriere/geocoder/wiki/OSM)**
+
+- **[Bing](https://github.com/DenisCarriere/geocoder/wiki/Bing)**
+
+- **[Nokia](https://github.com/DenisCarriere/geocoder/wiki/Nokia)**
+
+- **[Google](https://github.com/DenisCarriere/geocoder/wiki/Google)**
+
+- **[TomTom](https://github.com/DenisCarriere/geocoder/wiki/TomTom)**
+
+- **[MapQuest](https://github.com/DenisCarriere/geocoder/wiki/MapQuest)**
 
 ## Extras
 
