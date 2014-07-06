@@ -16,6 +16,8 @@
 
 - **[TomTom](https://github.com/DenisCarriere/geocoder/wiki/TomTom)**
 
+- **[Geonames](https://github.com/DenisCarriere/geocoder/wiki/Geonames)**
+
 - **[MapQuest](https://github.com/DenisCarriere/geocoder/wiki/MapQuest)**
 
 - **[Geocoder.ca](https://github.com/DenisCarriere/geocoder/wiki/Geocoder.ca)**
