@@ -1,6 +1,6 @@
 ### Quick Start
 
-- **[Installation](https://github.com/DenisCarriere/geocoder/wiki/Install)**
+- **[Installation](https://github.com/DenisCarriere/geocoder/wiki/Quickstart)**
 
 - **[Examples](https://github.com/DenisCarriere/geocoder/wiki/Examples)**
 
