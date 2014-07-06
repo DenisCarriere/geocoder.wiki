@@ -33,6 +33,11 @@ Using Geocoder you can retrieve Bing's geocoded data from Bing Maps REST Service
 * state
 * status
 
+## Parameters
+
+* :param location: Your search location you want geocoded.
+* :param key: (optional) use your own API Key from Bing.
+
 ## References
 
 * [GitHub Repo](https://github.com/DenisCarriere/geocoder)
@@ -69,10 +74,12 @@ Using Geocoder you can retrieve Bing's geocoded data from Bing Maps REST Service
 * address-postalCode: K1R 7K9
 * geocodePoints-type: Point
 * geocodePoints-calculationMethod: Rooftop
+* usageTypes: Route
 * resources-__type: Location:http://schemas.microsoft.com/search/local/ws/rest/v1
 * resources-entityType: Address
 * address-addressLine: 453 Booth St
-* traceId: 1b9f495537f945d997a9720061381168|CO30276243|02.00.162.2400|CO3SCH010265507, CO3SCH010265311, CO3SCH010273835, i-a58dfb8e.us-east-1c
+* matchCodes: Good
+* traceId: c258233b5486433d9ae2ed4d6cc96a81|CO30276301|02.00.162.2400|CO3SCH010265114, CO3SCH010265208, i-7162f57c.us-west-2b, CO3SCH010273844
 * resources-confidence: High
 * copyright: Copyright © 2014 Microsoft and its suppliers. All rights reserved. This API cannot be accessed and the content and any results may not be used, reproduced or transmitted in any manner without express written permission from Microsoft Corporation.
 * brandLogoUri: http://dev.virtualearth.net/Branding/logo_powered_by.png
