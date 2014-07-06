@@ -35,7 +35,7 @@ Using Geocoder you can retrieve Nokia's geocoded data from HERE Geocoding REST A
 * status
 * street_number
 
-# DEBUG - Nokia
+# Debug
 ## Connection
 * URL: [Nokia](http://geocoder.api.here.com/6.2/geocode.json?searchtext=Kingston+Ontario&app_code=q7R__C774SunvWJDEiWbcA&app_id=6QqTvc3kUWsMjYi7iGRb&gen=4)
 * Status: OK
