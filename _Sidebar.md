@@ -1,18 +1,26 @@
-### Providers
+### Quick Start
 
-**[OSM](https://github.com/DenisCarriere/geocoder/wiki/OSM)**
+- **[Installation](https://github.com/DenisCarriere/geocoder/wiki/Install)**
 
-**[Bing](https://github.com/DenisCarriere/geocoder/wiki/Bing)**
+- **[Examples](https://github.com/DenisCarriere/geocoder/wiki/Examples)**
 
-**[Google](https://github.com/DenisCarriere/geocoder/wiki/Google)**
+### Core Providers
 
-**[TomTom](https://github.com/DenisCarriere/geocoder/wiki/TomTom)**
+- **[OSM](https://github.com/DenisCarriere/geocoder/wiki/OSM)**
 
-**[MapQuest](https://github.com/DenisCarriere/geocoder/wiki/MapQuest)**
+- **[Bing](https://github.com/DenisCarriere/geocoder/wiki/Bing)**
 
-### Special
+- **[Nokia](https://github.com/DenisCarriere/geocoder/wiki/Nokia)**
 
-**[IP Address](https://github.com/DenisCarriere/geocoder/wiki/IP)**
+- **[Google](https://github.com/DenisCarriere/geocoder/wiki/Google)**
 
-**[Elevation](https://github.com/DenisCarriere/geocoder/wiki/Elevation)**
+- **[TomTom](https://github.com/DenisCarriere/geocoder/wiki/TomTom)**
+
+- **[MapQuest](https://github.com/DenisCarriere/geocoder/wiki/MapQuest)**
+
+### Extras
+
+- **[IP Address](https://github.com/DenisCarriere/geocoder/wiki/IP)**
+
+- **[Elevation](https://github.com/DenisCarriere/geocoder/wiki/Elevation)**
 
