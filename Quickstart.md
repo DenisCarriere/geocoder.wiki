@@ -1,6 +1,9 @@
 # Quickstart
 
 ## Installation
+This Python module is hosted on [PyPi](https://pypi.python.org/pypi).
+
+### Install
 Installing with ``PIP``
 
 ```bash
@@ -13,7 +16,8 @@ Installing with ``Easy Install`` **Not recommended**
 $ easy_install geocoder
 ```
 
-Upgrade Version
+### Upgrade
+When a newer versions is released, here's to install it.
 
 ```bash
 $ pip install geocoder --upgrade
