@@ -35,6 +35,12 @@ Using Geocoder you can retrieve Nokia's geocoded data from HERE Geocoding REST A
 * status
 * street_number
 
+## References
+
+* [GitHub Repo](https://github.com/DenisCarriere/geocoder)
+* [GitHub Wiki](https://github.com/DenisCarriere/geocoder/wiki)
+* [HERE Geocoding REST API](https://developer.here.com/rest-apis/documentation/geocoder)
+
 # Debug
 ## Connection
 * URL: [Nokia](http://geocoder.api.here.com/6.2/geocode.json?searchtext=Kingston+Ontario&app_code=q7R__C774SunvWJDEiWbcA&app_id=6QqTvc3kUWsMjYi7iGRb&gen=4)
@@ -87,8 +93,3 @@ Using Geocoder you can retrieve Nokia's geocoded data from HERE Geocoding REST A
 * CountryName: Canada
 * Address-City: Kingston
 * Address-County: Frontenac
-
-## References
-* [GitHub Repo](https://github.com/DenisCarriere/geocoder)
-* [GitHub Wiki](https://github.com/DenisCarriere/geocoder/wiki)
-* [HERE Geocoding REST API](https://developer.here.com/rest-apis/documentation/geocoder)
