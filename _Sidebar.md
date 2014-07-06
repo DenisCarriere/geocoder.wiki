@@ -1,1 +1,1 @@
-* [Bing](https://github.com/DenisCarriere/geocoder/wiki/Bing)
+[Bing](https://github.com/DenisCarriere/geocoder/wiki/Bing)
