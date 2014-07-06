@@ -34,8 +34,8 @@ Using Geocoder you can retrieve TomTom's geocoded data from Geocoding API.
 
 ## Parameters
 
-* :param location: Your search location you want geocoded.
-* :param key: (optional) use your own API Key from TomTom.
+* :param ``location``: Your search location you want geocoded.
+* :param ``key``: (optional) use your own API Key from TomTom.
 
 ## References
 
