@@ -4,7 +4,7 @@ The geocoding service enables you to take an address and get the
 associated latitude and longitude. You can also use any latitude 
 and longitude pair and get the associated address. Three types of 
 geocoding are offered: address, reverse, and batch.
-Using Geocoder you can retrieve MapQuest's geocoded data from HERE Geocoding REST API.
+Using Geocoder you can retrieve MapQuest's geocoded data from Geocoding Service.
 
 ## Python Example
 
@@ -34,7 +34,7 @@ Using Geocoder you can retrieve MapQuest's geocoded data from HERE Geocoding RES
 
 * [GitHub Repo](https://github.com/DenisCarriere/geocoder)
 * [GitHub Wiki](https://github.com/DenisCarriere/geocoder/wiki)
-* [HERE Geocoding REST API](http://www.mapquestapi.com/geocoding/)
+* [Geocoding Service](http://www.mapquestapi.com/geocoding/)
 
 # Debug
 ## Connection
