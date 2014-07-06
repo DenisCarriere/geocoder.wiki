@@ -41,7 +41,7 @@ Here is a list of providers that are available for use with FREE/limited restric
 
 The fun extra stuff I added to enjoy some cool features the web has to offer.
 
-- **[IP Address](https://github.com/DenisCarriere/geocoder/wiki/IP)**
+- **[IP Address](https://github.com/DenisCarriere/geocoder/wiki/IP Address)**
 
 - **[Elevation (Meters)](https://github.com/DenisCarriere/geocoder/wiki/Elevation)**
 
