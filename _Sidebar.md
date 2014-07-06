@@ -1,4 +1,4 @@
-# Geocode Providers
+### Geocode Providers
 
 **[Bing](https://github.com/DenisCarriere/geocoder/wiki/Bing)**
 
