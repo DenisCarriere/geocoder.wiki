@@ -1,6 +1,8 @@
 # OSM
 
-Nominatim (from the Latin, 'by name') is a tool to search OSM data by name and address and to generate synthetic addresses of OSM points (reverse geocoding). Using Geocoder you can retrieve OSM's geocoded data from Nominatim.
+Nominatim (from the Latin, 'by name') is a tool to search OSM data by name 
+and address and to generate synthetic addresses of OSM points (reverse geocoding).
+Using Geocoder you can retrieve OSM's geocoded data from Nominatim.
 
 ## Python Example
 
@@ -30,6 +32,10 @@ Nominatim (from the Latin, 'by name') is a tool to search OSM data by name and a
 * status
 * street_number
 * suburb
+
+## Parameters
+
+* :param location: Your search location you want geocoded.
 
 ## References
 
