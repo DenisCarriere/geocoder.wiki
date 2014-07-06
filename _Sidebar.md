@@ -20,7 +20,7 @@
 
 ### Extras
 
-- **[IP Address](https://github.com/DenisCarriere/geocoder/wiki/IP)**
+- **[IP Address](https://github.com/DenisCarriere/geocoder/wiki/IP Address)**
 
 - **[Elevation (Meters)](https://github.com/DenisCarriere/geocoder/wiki/Elevation)**
 
