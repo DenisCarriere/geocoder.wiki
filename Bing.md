@@ -32,7 +32,6 @@ Using Geocoder you can retrieve Bing's geocoded data from Bing Maps REST Service
 * route
 * state
 * status
-* status_description
 
 # DEBUG - Bing
 ## Connection
