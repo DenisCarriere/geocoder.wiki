@@ -28,10 +28,14 @@ A compilation of providers that are available for FREE use with limited restrict
 
 The fun extra stuff I added to enjoy some cool features the web has to offer.
 
-- IP Address Lookup
-- Elevation (meters)
-- Time Zones
-- CanadaPost
+- **[IP Address](https://github.com/DenisCarriere/geocoder/wiki/IP)**
+
+- **[Elevation (Meters)](https://github.com/DenisCarriere/geocoder/wiki/Elevation)**
+
+- **[Time Zone](https://github.com/DenisCarriere/geocoder/wiki/TimeZone)**
+
+- **[CanadaPost](https://github.com/DenisCarriere/geocoder/wiki/CanadaPost)**
+
 
 ### Topic not available?
 
