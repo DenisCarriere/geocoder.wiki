@@ -7,7 +7,7 @@ Using Geocoder you can retrieve TimeZone's geocoded data from Google Time Zone A
 
 ## Python Example
 
-```xml
+```python
 >>> import geocoder
 >>> g = geocoder.timezone(<address or [lat,lng]>)
 >>> g.timezone
