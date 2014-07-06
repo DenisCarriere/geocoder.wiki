@@ -1,7 +1,7 @@
 # Nokia
 
 Send a request to the geocode endpoint to find an address using a combination of
-country, state, county, city, postal code, district, street and house number. 
+country, state, county, city, postal code, district, street and house number.
 Using Geocoder you can retrieve Nokia's geocoded data from HERE Geocoding REST API.
 
 ## Python Example
@@ -34,6 +34,11 @@ Using Geocoder you can retrieve Nokia's geocoded data from HERE Geocoding REST A
 * status
 * street_number
 
+## Parameters
+
+* :param location: Your search location you want geocoded.
+* :param app_code: (optional) use your own Application Code from Nokia.
+
 ## References
 
 * [GitHub Repo](https://github.com/DenisCarriere/geocoder)
@@ -56,7 +61,6 @@ Using Geocoder you can retrieve Nokia's geocoded data from HERE Geocoding REST A
 * country: Canada
 * provider: Nokia
 * county: Frontenac
-* state: Ontario
 * bbox: {'northeast': {'lat': 44.47977, 'lng': -76.23425}, 'southwest': {'lat': 44.17775, 'lng': -76.71257}}
 * address: Kingston, ON, Canada
 * lat: 44.23154
@@ -77,13 +81,12 @@ Using Geocoder you can retrieve Nokia's geocoded data from HERE Geocoding REST A
 * StateName: Ontario
 * DisplayPosition-Latitude: 44.23154
 * Address-Country: CAN
-* Address-StateName: Ontario
+* MatchQuality-State: 1.0
 * Result-Relevance: 1.0
 * Address-State: ON
 * Location-LocationType: point
 * Result-MatchLevel: city
 * TopLeft-Latitude: 44.47977
-* MatchQuality-State: 1.0
 * NavigationPosition-Longitude: -76.47933
 * BottomRight-Longitude: -76.23425
 * TopLeft-Longitude: -76.71257
