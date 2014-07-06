@@ -9,9 +9,9 @@ Using Geocoder you can retrieve TimeZone's geocoded data from Google Time Zone A
 
 ```python
 >>> import geocoder
->>> g = geocoder.timezone(<address or [lat,lng]>)
+>>> g = geocoder.timezone('<address or [lat,lng]>')
 >>> g.timezone
-Eastern Daylight Time
+'Eastern Daylight Time'
 ...
 ```
 
