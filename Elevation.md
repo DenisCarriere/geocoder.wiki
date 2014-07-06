@@ -1,8 +1,11 @@
 # Elevation
 
-The Time Zone API provides time offset data for locations on the surface of the earth.
-Requesting the time zone information for a specific Latitude/Longitude pair will
-return the name of that time zone, the time offset from UTC, and the Daylight Savings offset.
+The Elevation API provides elevation data for all locations on the surface of the
+earth, including depth locations on the ocean floor (which return negative values).
+In those cases where Google does not possess exact elevation measurements at the
+precise location you request, the service will interpolate and return an averaged
+value using the four nearest locations.
+
 Using Geocoder you can retrieve Elevation's geocoded data from Google Elevevation API.
 
 ## Python Example
