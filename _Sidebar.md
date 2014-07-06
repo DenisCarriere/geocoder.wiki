@@ -22,6 +22,8 @@
 
 ### Extras
 
+- **[Reverse Geocoding](https://github.com/DenisCarriere/geocoder/wiki/Reverse)**
+
 - **[IP Address](https://github.com/DenisCarriere/geocoder/wiki/IP Address)**
 
 - **[Elevation (Meters)](https://github.com/DenisCarriere/geocoder/wiki/Elevation)**
