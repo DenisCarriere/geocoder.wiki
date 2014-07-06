@@ -22,5 +22,8 @@
 
 - **[IP Address](https://github.com/DenisCarriere/geocoder/wiki/IP)**
 
-- **[Elevation](https://github.com/DenisCarriere/geocoder/wiki/Elevation)**
+- **[Elevation (Meters)](https://github.com/DenisCarriere/geocoder/wiki/Elevation)**
 
+- **[Time Zone](https://github.com/DenisCarriere/geocoder/wiki/TimeZone)**
+
+- **[CanadaPost](https://github.com/DenisCarriere/geocoder/wiki/CanadaPost)**
