@@ -1,1 +1,0 @@
-[Bing](https://github.com/DenisCarriere/geocoder/wiki/Bing)
