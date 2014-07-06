@@ -23,7 +23,7 @@ pip install geocoder
 ```
 
 ### Providers
-Here is a list of providers that are available for use with FREE/limited restrictions.
+Here is a list of providers that are available for use with **FREE**/limited restrictions.
 
 - **[OSM](https://github.com/DenisCarriere/geocoder/wiki/OSM)**
 
