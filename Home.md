@@ -37,7 +37,7 @@ Here is a list of providers that are available for use with **FREE** or limited 
 
 - **[MapQuest](https://github.com/DenisCarriere/geocoder/wiki/MapQuest)**
 
-- **[Geolytica](https://github.com/DenisCarriere/geocoder/wiki/Geolytica)**
+- **[Geocoder.ca](https://github.com/DenisCarriere/geocoder/wiki/Geocoder.ca)**
 
 ## Extras
 
