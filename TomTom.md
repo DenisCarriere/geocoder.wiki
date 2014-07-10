@@ -9,7 +9,7 @@ Using Geocoder you can retrieve TomTom's geocoded data from Geocoding API.
 ## Python Example
 
 ```python
->>> import geocoder
+>>> import geocoder # pip install geocoder
 >>> g = geocoder.tomtom('<address>')
 >>> g.lat, g.lng
 45.413140 -75.656703
