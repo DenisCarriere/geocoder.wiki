@@ -8,7 +8,7 @@ Using Geocoder you can retrieve GeoNames's geocoded data from GeoNames REST Web 
 ## Python Example
 
 ```python
->>> import geocoder
+>>> import geocoder # pip install geocoder
 >>> g = geocoder.geonames('<address>')
 >>> g.lat, g.lng
 45.413140 -75.656703
