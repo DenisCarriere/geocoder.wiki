@@ -6,9 +6,10 @@ Every task is made easy with tons of ``help`` & ``debug`` commands!
 
 ```python
 >>> import geocoder # pip install geocoder
->>> g = geocoder.google(<address>)
+>>> g = geocoder.google('<address>')
 >>> g.lat, g.lng
 45.413140 -75.656703
+...
 ```
 
 ![Providers](https://pbs.twimg.com/media/Bqi8kThCUAAboo0.png)
@@ -19,7 +20,7 @@ A place to get you started on how to use this module and set up your work statio
 
 **Install from PyPi**
 ```bash
-pip install geocoder
+$ pip install geocoder
 ```
 
 ### Visit the [Wiki](https://github.com/DenisCarriere/geocoder/wiki/)
@@ -36,6 +37,8 @@ Here is a list of providers that are available for use with **FREE** or limited 
 - **[Nokia](https://github.com/DenisCarriere/geocoder/wiki/Nokia)**
 
 - **[Google](https://github.com/DenisCarriere/geocoder/wiki/Google)**
+
+- **[ArcGIS](https://github.com/DenisCarriere/geocoder/wiki/ArcGIS)**
 
 - **[TomTom](https://github.com/DenisCarriere/geocoder/wiki/TomTom)**
 
