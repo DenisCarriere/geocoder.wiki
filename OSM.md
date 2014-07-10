@@ -7,7 +7,7 @@ Using Geocoder you can retrieve OSM's geocoded data from Nominatim.
 ## Python Example
 
 ```python
->>> import geocoder
+>>> import geocoder # pip install geocoder
 >>> g = geocoder.osm('<address>')
 >>> g.lat, g.lng
 45.413140 -75.656703
