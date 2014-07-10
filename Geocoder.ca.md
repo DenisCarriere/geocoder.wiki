@@ -6,8 +6,8 @@ Using Geocoder you can retrieve Geolytica's geocoded data from Geocoder.ca.
 ## Python Example
 
 ```python
->>> import geocoder
->>> g = geocoder.geolytica(<address>)
+>>> import geocoder # pip install geocoder
+>>> g = geocoder.geolytica('<address>')
 >>> g.lat, g.lng
 45.413140 -75.656703
 ...
