@@ -9,7 +9,7 @@ Using Geocoder you can retrieve MapQuest's geocoded data from Geocoding Service.
 ## Python Example
 
 ```python
->>> import geocoder
+>>> import geocoder # pip install geocoder
 >>> g = geocoder.mapquest('<address>')
 >>> g.lat, g.lng
 45.413140 -75.656703
