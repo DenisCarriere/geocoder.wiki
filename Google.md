@@ -8,7 +8,7 @@ Using Geocoder you can retrieve Google's geocoded data from Google Geocoding API
 ## Python Example
 
 ```python
->>> import geocoder
+>>> import geocoder # pip install geocoder
 >>> g = geocoder.google('<address>')
 >>> g.lat, g.lng
 45.413140 -75.656703
