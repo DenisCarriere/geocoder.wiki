@@ -7,7 +7,7 @@ Using Geocoder you can retrieve Nokia's geocoded data from HERE Geocoding REST A
 ## Python Example
 
 ```python
->>> import geocoder
+>>> import geocoder # pip install geocoder
 >>> g = geocoder.nokia('<address>')
 >>> g.lat, g.lng
 45.413140 -75.656703
