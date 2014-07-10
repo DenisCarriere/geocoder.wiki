@@ -10,8 +10,8 @@ Using Geocoder you can retrieve ArcGIS's geocoded data from ArcGIS REST API.
 ## Python Example
 
 ```python
->>> import geocoder
->>> g = geocoder.arcgis('<address>') # pip install geocoder
+>>> import geocoder # pip install geocoder
+>>> g = geocoder.arcgis('<address>')
 >>> g.lat, g.lng
 45.413140 -75.656703
 ...
