@@ -12,6 +12,8 @@
 
 - **[Nokia](https://github.com/DenisCarriere/geocoder/wiki/Nokia)**
 
+- **[Yahoo](https://github.com/DenisCarriere/geocoder/wiki/Yahoo)**
+
 - **[ArcGIS](https://github.com/DenisCarriere/geocoder/wiki/ArcGIS)**
 
 - **[Google](https://github.com/DenisCarriere/geocoder/wiki/Google)**
