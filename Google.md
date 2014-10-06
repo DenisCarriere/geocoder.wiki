@@ -3,7 +3,7 @@
 Geocoding is the process of converting addresses (like "1600 Amphitheatre Parkway, 
 Mountain View, CA") into geographic coordinates (like latitude 37.423021 and 
 longitude -122.083739), which you can use to place markers or position the map.
-Using Geocoder you can retrieve Google's geocoded data from Google Geocoding API.
+Using Geocoder you can retrieve google's geocoded data from Google Geocoding API.
 
 ## Python Example
 
@@ -19,9 +19,9 @@ Using Geocoder you can retrieve Google's geocoded data from Google Geocoding API
 
 * accuracy
 * address
-* bbox
 * country
 * county
+* error
 * lat
 * lng
 * locality
@@ -35,11 +35,12 @@ Using Geocoder you can retrieve Google's geocoded data from Google Geocoding API
 * status
 * street_number
 * sublocality
+* subpremise
 
 ## Parameters
 
-* :param location: Your search location you want geocoded.
-* :param short_name: (optional) if ``False`` will retrieve the results with Long names.
+* :param ``location``: Your search location you want geocoded.
+* :param ``short_name``: (optional) if ``False`` will retrieve the results with Long names.
 
 ## References
 
@@ -49,64 +50,66 @@ Using Geocoder you can retrieve Google's geocoded data from Google Geocoding API
 
 # Debug
 ## Connection
-* URL: [Google](https://maps.googleapis.com/maps/api/geocode/json?sensor=false&address=453+Booth+Street%2C+Ottawa)
+* URL: [Google](https://maps.googleapis.com/maps/api/geocode/json?sensor=false&address=10+West+10th+Street+%2310%2C+New+York%2C+NY+10011%2C+USA)
 * Status: OK
 * Status Code: 200
 * Parameter [sensor]: false
-* Parameter [address]: 453 Booth Street, Ottawa
+* Parameter [address]: 10 West 10th Street #10, New York, NY 10011, USA
 
 ## JSON Attributes
 * status: OK
-* neighborhood: Centretown West
-* street_number: 453
-* locality: Ottawa
-* country: CA
-* route: Booth St
-* provider: Google
-* location: 453 Booth Street, Ottawa
-* county: Ottawa Division
-* state: ON
-* bbox: {'northeast': {'lat': 45.4062517802915, 'lng': -75.7064560697085}, 'southwest': {'lat': 45.40355381970851, 'lng': -75.7091540302915}}
-* address: 453 Booth Street, Ottawa, ON K1R 7K9, Canada
-* lat: 45.4049053
-* lng: -75.7077965
-* postal: K1R 7K9
-* quality: street_address
-* wkt: {'polygon': 'POLYGON((-75.7064560697 45.4062517803, -75.7064560697 45.4035538197, -75.7091540303 45.4035538197, -75.7091540303 45.4062517803, -75.7064560697 45.4062517803))', 'point': 'POINT(-75.7077965 45.4049053)'}
-* sublocality: Old City
-* accuracy: RANGE_INTERPOLATED
+* neighborhood: Lower Manhattan
+* street_number: 10
+* locality: New York
+* country: US
+* route: W 10th St
+* provider: google
+* county: New York County
+* state: NY
+* location: 10 West 10th Street #10, New York, NY 10011, USA
+* address: 10 West 10th Street #10, New York, NY 10011, USA
+* lat: 40.733542
+* subpremise: 10
+* lng: -73.996326
+* postal: 10011
+* quality: subpremise
+* sublocality: Manhattan
+* accuracy: ROOFTOP
 
 ## Provider's Attributes
-* neighborhood: Centretown West
-* country-long_name: Canada
-* administrative_area_level_1-long_name: Ontario
-* formatted_address: 453 Booth Street, Ottawa, ON K1R 7K9, Canada
-* southwest-lat: 45.4035538197
-* administrative_area_level_2-long_name: Ottawa Division
-* street_number: 453
-* locality: Ottawa
-* locality-long_name: Ottawa
-* political: CA
-* southwest-lng: -75.7091540303
-* location-lng: -75.7077965
-* political-long_name: Canada
-* administrative_area_level_2: Ottawa Division
+* neighborhood: Lower Manhattan
+* country-long_name: United States
+* administrative_area_level_1-long_name: New York
+* formatted_address: 10 West 10th Street #10, New York, NY 10011, USA
+* southwest-lat: 40.7321930197
+* subpremise-long_name: 10
+* street_number: 10
+* locality: New York
+* subpremise: 10
+* locality-long_name: New York
+* political: US
+* southwest-lng: -73.9976749803
+* location-lng: -73.996326
+* political-long_name: United States
+* partial_match: True
+* administrative_area_level_2: New York County
 * status: OK
-* sublocality_level_1: Old City
-* types_street_address: True
-* northeast-lng: -75.7064560697
-* street_number-long_name: 453
-* postal_code-long_name: K1R 7K9
-* types: street_address
-* sublocality-long_name: Old City
-* northeast-lat: 45.4062517803
-* sublocality_level_1-long_name: Old City
-* country: CA
-* route: Booth St
-* location-lat: 45.4049053
-* geometry-location_type: RANGE_INTERPOLATED
-* neighborhood-long_name: Centretown West
-* administrative_area_level_1: ON
-* route-long_name: Booth Street
-* postal_code: K1R 7K9
-* sublocality: Old City
+* administrative_area_level_2-long_name: New York County
+* sublocality_level_1: Manhattan
+* types_subpremise: True
+* northeast-lng: -73.9949770197
+* street_number-long_name: 10
+* postal_code-long_name: 10011
+* types: subpremise
+* sublocality-long_name: Manhattan
+* northeast-lat: 40.7348909803
+* sublocality_level_1-long_name: Manhattan
+* country: US
+* route: W 10th St
+* location-lat: 40.733542
+* geometry-location_type: ROOFTOP
+* neighborhood-long_name: Lower Manhattan
+* administrative_area_level_1: NY
+* route-long_name: West 10th Street
+* postal_code: 10011
+* sublocality: Manhattan
