@@ -33,12 +33,14 @@ To retrieve your own IP address, simply have `'me'` as the input.
 ## Geocoder Attributes
 
 ```
-g.address      g.debug        g.isp          g.ok           g.status
-g.api          g.domain       g.json         g.params       g.status_code
-g.city         g.geometry     g.lat          g.parse        g.url
-g.content      g.headers      g.latlng       g.postal       g.wkt
-g.continent    g.help         g.lng          g.provider     g.x
-g.country      g.ip           g.location     g.state        g.y
+g.address      g.error        g.latlng       g.state
+g.api          g.geometry     g.lng          g.status
+g.city         g.headers      g.location     g.status_code
+g.content      g.help         g.ok           g.url
+g.continent    g.ip           g.params       g.wkt
+g.country      g.isp          g.parse        g.x
+g.debug        g.json         g.postal       g.y
+g.domain       g.lat          g.provider     
 ```
 
 ## Parameters
