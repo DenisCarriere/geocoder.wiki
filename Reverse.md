@@ -7,7 +7,7 @@ Using Geocoder you can retrieve Reverse's geocoded data from Google Geocoding AP
 
 ## Python Example
 
-At the moment the two providers that have the functionality of Reverse geocoding are **Google** & **Bing**.
+At the moment the two providers that have the functionality of Reverse geocoding are **Google** & **Bing**. Simply include the `reverse=True` parameter.
 
 ```python
 >>> import geocoder
