@@ -6,6 +6,8 @@
 
 ### Providers
 
+- **[OpenCage](https://github.com/DenisCarriere/geocoder/wiki/OpenCage)**
+
 - **[OSM](https://github.com/DenisCarriere/geocoder/wiki/OSM)**
 
 - **[Bing](https://github.com/DenisCarriere/geocoder/wiki/Bing)**
