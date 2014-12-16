@@ -81,3 +81,15 @@ JSON
     "postal": "K2P"
 }
 ```
+OSM
+---
+```json
+{
+    "addr:postal": "K2P", 
+    "addr:city": "Ottawa", 
+    "addr:state": "Ontario", 
+    "y": 45.413, 
+    "x": -75.691, 
+    "addr:country": "Canada"
+}
+```
