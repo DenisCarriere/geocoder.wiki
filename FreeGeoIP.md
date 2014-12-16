@@ -63,3 +63,21 @@ GeoJSON
     }
 }
 ```
+JSON
+----
+```json
+{
+    "status": "OK", 
+    "city": "Ottawa", 
+    "ip": "99.240.181.199", 
+    "address": "Ottawa, Ontario Canada", 
+    "provider": "freegeoip", 
+    "time_zone": "America/Toronto", 
+    "state": "Ontario", 
+    "location": "99.240.181.199", 
+    "country": "Canada", 
+    "lat": 45.413, 
+    "lng": -75.691, 
+    "postal": "K2P"
+}
+```
