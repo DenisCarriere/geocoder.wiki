@@ -28,6 +28,8 @@ Examples
 
 ```bash
 $ geocode '99.240.181.199' --provider freegeoip --pretty --geojson
+$ geocode '99.240.181.199' --provider freegeoip --pretty --json
+$ geocode '99.240.181.199' --provider freegeoip --pretty --osm
 ```
 **iPython**
 
@@ -36,6 +38,9 @@ $ ipython
 >>> import geocoder
 >>> g = geocoder.freegeoip('99.240.181.199')
 <[OK] Freegeoip - Geocode [Ottawa, Ontario Canada]>
+>>> g.geojson
+>>> g.json
+>>> g.osm
 ```
 GeoJSON
 -------
