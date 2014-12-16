@@ -15,15 +15,15 @@ http://freegeoip.net/
 
 OSM Quality (4/6)
 -----------------
-[ ] addr:housenumber
-[ ] addr:street
-[x] addr:city
-[x] addr:state
-[x] addr:country
-[x] addr:postal
+- [ ] addr:housenumber
+- [ ] addr:street
+- [x] addr:city
+- [x] addr:state
+- [x] addr:country
+- [x] addr:postal
 
-CLI Examples
-------------
+CLI Example
+-----------
 ```bash
 $ geocode '99.240.181.199' --provider freegeoip --pretty --geojson
 ```
