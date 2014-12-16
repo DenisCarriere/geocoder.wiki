@@ -30,6 +30,16 @@ To retrieve your own IP address, simply have `'me'` as the input.
 ...
 ```
 
+Auto detection of IP address for flexible inputs.
+
+```python
+>>> import geocoder
+>>> g = geocoder.ip('This is my ip 74.125.226.99')
+<[OK] Ip - Geocode [Mountain View, California United States]>
+>>> g = geocoder.ip('No IP address in string')
+<[ERROR - IP Address Invalid] Ip - Geocode []>
+```
+
 ## Geocoder Attributes
 
 ```
