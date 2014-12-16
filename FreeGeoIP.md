@@ -22,12 +22,21 @@ OSM Quality (4/6)
 - [x] addr:country
 - [x] addr:postal
 
-CLI Example
------------
+Examples
+--------
+**CLI**
+
 ```bash
 $ geocode '99.240.181.199' --provider freegeoip --pretty --geojson
 ```
+**iPython**
 
+```python
+$ ipython
+>>> import geocoder
+>>> g = geocoder.freegeoip('99.240.181.199')
+<[OK] Freegeoip - Geocode [Ottawa, Ontario Canada]>
+```
 GeoJSON
 -------
 ```json
