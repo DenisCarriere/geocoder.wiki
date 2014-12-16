@@ -1,0 +1,56 @@
+FreeGeoIP.net
+=============
+freegeoip.net provides a public HTTP API for software developers to 
+search the geolocation of IP addresses. It uses a database of IP addresses 
+that are associated to cities along with other relevant information like 
+time zone, latitude and longitude.
+
+You're allowed up to 10,000 queries per hour by default. Once this 
+limit is reached, all of your requests will result in HTTP 403, 
+forbidden, until your quota is cleared. 
+
+API Reference
+-------------
+http://freegeoip.net/
+
+OSM Quality (4/6)
+-----------------
+[ ] addr:housenumber
+[ ] addr:street
+[x] addr:city
+[x] addr:state
+[x] addr:country
+[x] addr:postal
+
+CLI Examples
+------------
+```bash
+$ geocode '99.240.181.199' --provider freegeoip --pretty --geojson
+```
+
+GeoJSON
+-------
+```json
+{
+    "geometry": {
+        "type": "Point", 
+        "coordinates": [
+            -75.691, 
+            45.413
+        ]
+    }, 
+    "type": "Feature", 
+    "properties": {
+        "status": "OK", 
+        "city": "Ottawa", 
+        "ip": "99.240.181.199", 
+        "address": "Ottawa, Ontario Canada", 
+        "provider": "freegeoip", 
+        "time_zone": "America/Toronto", 
+        "state": "Ontario", 
+        "location": "99.240.181.199", 
+        "country": "Canada", 
+        "postal": "K2P"
+    }
+}
+```
