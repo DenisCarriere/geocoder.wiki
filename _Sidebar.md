@@ -28,6 +28,12 @@
 
 - **[Geocoder.ca](https://github.com/DenisCarriere/geocoder/wiki/Geocoder.ca)**
 
+### IP Address
+
+- **[FreeGeoIP](https://github.com/DenisCarriere/geocoder/wiki/FreeGeoIP)**
+
+- **[MaxMind](https://github.com/DenisCarriere/geocoder/wiki/Maxmind)**
+
 ### Extras
 
 - **[Reverse Geocoding](https://github.com/DenisCarriere/geocoder/wiki/Reverse)**
