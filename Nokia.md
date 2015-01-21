@@ -8,12 +8,17 @@ Using Geocoder you can retrieve Nokia's geocoded data from HERE Geocoding REST A
 
 ```python
 >>> import geocoder # pip install geocoder
->>> g = geocoder.nokia('<address>', app_id='<YOUR APP ID>', app_code='<YOUR APP CODE>')
+>>> g = geocoder.nokia('Ottawa, Ontario')
 45.413140 -75.656703
 ...
 ```
 If you want to use your own `app_id` & `app_code`, you must register an app at the [Nokia Developer](https://developer.here.com/geocoder).
 
+```python
+>>> g = geocoder.nokia('Ottawa, Ontario', 
+                    app_id='<YOUR APP ID>',
+                    app_code='<YOUR APP CODE>')
+```
 
 ## Geocoder Attributes
 
@@ -39,6 +44,7 @@ If you want to use your own `app_id` & `app_code`, you must register an app at t
 
 * :param location: Your search location you want geocoded.
 * :param app_code: (optional) use your own Application Code from Nokia.
+* :param app_id: (optional) use your own Application ID from Nokia.
 
 ## References
 
