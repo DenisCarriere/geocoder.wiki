@@ -2,6 +2,8 @@
 
 - **[Installation](https://github.com/DenisCarriere/geocoder/wiki/Quickstart)**
 
+- **[CLI](https://github.com/DenisCarriere/geocoder/wiki/CLI)**
+
 - **[Examples](https://github.com/DenisCarriere/geocoder/wiki/Examples)**
 
 ### Providers
