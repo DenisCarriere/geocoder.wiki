@@ -44,7 +44,7 @@ $ pip install geocoder
 - [CanadaPost]
 - [FreeGeoIP]
 - [Geocoder.ca]
-- [Geonames
+- [Geonames]
 - [Google]
 - [MapQuest]
 - [MaxMind]
