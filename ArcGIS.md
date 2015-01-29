@@ -17,25 +17,25 @@ https://developers.arcgis.com/rest/geocode/api-reference/geocoding-find.htm
 - [ ] addr:city
 - [ ] addr:state
 - [ ] addr:country
-- [x] addr:postal
+- [x] **addr:postal**
 
 ## Attributes (12/18)
 
 - [ ] accuracy
-- [x] address
-- [x] bbox
+- [x] **address**
+- [x] **bbox**
 - [ ] city
-- [x] confidence
+- [x] **confidence**
 - [ ] country
 - [ ] housenumber
-- [x] lat
-- [x] lng
-- [x] location
-- [x] ok
-- [x] postal
-- [x] provider
-- [x] quality
-- [x] score
+- [x] **lat**
+- [x] **lng**
+- [x] **location**
+- [x] **ok**
+- [x] **postal**
+- [x] **provider**
+- [x] **quality**
+- [x] **score**
 - [ ] state
-- [x] status
+- [x] **status**
 - [ ] street
