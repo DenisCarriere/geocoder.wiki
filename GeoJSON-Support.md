@@ -1,3 +1,5 @@
+[<< Back to Home](https://github.com/DenisCarriere/geocoder/wiki/)
+
 # GeoJSON Support
 
 GeoJSON is a format for encoding a variety of geographic data structures. A complete GeoJSON data structure is always an object (in JSON terms). In GeoJSON, an object consists of a collection of name/value pairs -- also called members. For each member, the name is always a string. Member values are either a string, number, object, array or one of the literals: true, false, and null.
