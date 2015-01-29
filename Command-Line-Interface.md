@@ -1,3 +1,5 @@
+[<< Back to Home](https://github.com/DenisCarriere/geocoder/wiki/)
+
 # Command Line Interface
 
 The command line tool allows you to geocode one or many strings, either passed as an argument, passed via STDIN, or contained in a referenced file.
