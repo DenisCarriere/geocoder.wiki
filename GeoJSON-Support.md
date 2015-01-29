@@ -10,6 +10,7 @@ GeoJSON is a format for encoding a variety of geographic data structures. A comp
 >>> import geocoder
 >>> g = geocoder.google("New York City")
 >>> g.geojson
+...
 ```
 
 ## GeoJSON Output
