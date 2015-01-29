@@ -6,6 +6,15 @@ business names, and so on.  The output points can be visualized on a map,
 inserted as stops for a route, or loaded as input for a spatial analysis.
 an address, retrieving imagery metadata, or creating a route.
 
+## Python Example
+
+```python
+>>> import geocoder
+>>> g = geocoder.arcgis('New York City')
+>>> g.json
+...
+```
+
 ## API Reference
 
 https://developers.arcgis.com/rest/geocode/api-reference/geocoding-find.htm
