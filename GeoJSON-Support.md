@@ -12,6 +12,10 @@ GeoJSON is a format for encoding a variety of geographic data structures. A comp
 >>> g.geojson
 ```
 
+## GeoJSON Output
+
+The difference between the GeoJSON and JSON response is the `geometry` attribute is in accordance with GeoJSON specification; All attributes are nested in the `properties` attribute and the `bbox` (bounding box) is formatted to the GeoJSON spec.
+
 ```json
 {
     "geometry": {
