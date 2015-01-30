@@ -18,17 +18,19 @@ This data was collected in the field using GPS software on handheld computers. N
 ## JSON Output
 
 ```json
-{'accuracy': 100,
- 'address': u'453 BOOTH ST, K1R7K9',
- 'city': 'Ottawa',
- 'country': 'Canada',
- 'housenumber': 453,
- 'lat': 45.40490114288874,
- 'lng': -75.70755144879519,
- 'location': '453 Booth Street',
- 'ok': True,
- 'postal': u'K1R7K9',
- 'provider': 'ottawa',
- 'state': 'Ontario',
- 'status': 'OK'}
+{
+    "status": "OK", 
+    "city": "Ottawa", 
+    "ok": true, 
+    "country": "Canada", 
+    "provider": "ottawa", 
+    "state": "Ontario", 
+    "location": "1552 Payette dr.", 
+    "address": "1552 PAYETTE DR, K1E1S9", 
+    "lat": 45.470070495887775, 
+    "lng": -75.49738874119588, 
+    "postal": "K1E1S9", 
+    "housenumber": 1552, 
+    "accuracy": 100
+}
 ```
