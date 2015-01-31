@@ -11,8 +11,7 @@ At the moment the two providers that have the functionality of Reverse geocoding
 
 ```python
 >>> import geocoder
->>> g = geocoder.bing(['lat','lng'], reverse=True)
->>> g.address
-'453 Booth Street, Ottawa'
+>>> g = geocoder.google([44.501,-75.133], method='reverse')
+>>> g.json
 ...
 ```
