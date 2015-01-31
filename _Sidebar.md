@@ -47,3 +47,5 @@
 - **[Time Zone](https://github.com/DenisCarriere/geocoder/wiki/TimeZone)**
 
 - **[CanadaPost](https://github.com/DenisCarriere/geocoder/wiki/CanadaPost)**
+
+- **[Proxies](https://github.com/DenisCarriere/geocoder/wiki/Proxies)**
