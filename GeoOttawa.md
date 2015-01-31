@@ -25,12 +25,12 @@ This data was collected in the field using GPS software on handheld computers. N
     "country": "Canada", 
     "provider": "ottawa", 
     "state": "Ontario", 
-    "location": "1552 Payette dr.", 
-    "address": "1552 PAYETTE DR, K1E1S9", 
-    "lat": 45.470070495887775, 
-    "lng": -75.49738874119588, 
-    "postal": "K1E1S9", 
-    "housenumber": 1552, 
+    "location": "453 Booth Street", 
+    "address": "453 BOOTH ST, K1R7K9", 
+    "lat": 45.40490114288874, 
+    "lng": -75.70755144879519, 
+    "postal": "K1R7K9", 
+    "housenumber": 453, 
     "accuracy": 100
 }
 ```
