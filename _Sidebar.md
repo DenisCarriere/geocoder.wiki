@@ -48,4 +48,4 @@
 
 - **[CanadaPost](https://github.com/DenisCarriere/geocoder/wiki/CanadaPost)**
 
-- **[Proxies](https://github.com/DenisCarriere/geocoder/wiki/Proxies)**
+- **[Using Proxies](https://github.com/DenisCarriere/geocoder/wiki/Proxies)**
