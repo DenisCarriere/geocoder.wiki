@@ -22,9 +22,9 @@ If you want to use your own `app_id` & `app_code`, you must register an app at t
 
 ## Parameters
 
-* :param location: Your search location you want geocoded.
-* :param app_code: (optional) use your own Application Code from HERE.
-* :param app_id: (optional) use your own Application ID from HERE.
+- **location**: Your search location you want geocoded.
+- **app_code**: (optional) use your own Application Code from HERE.
+- **app_id**: (optional) use your own Application ID from HERE.
 
 ## References
 
