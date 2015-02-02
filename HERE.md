@@ -40,10 +40,11 @@ If you want to use your own `app_id` & `app_code`, you must register an app at t
     "city": "Espoo", 
     "confidence": 1, 
     "ok": true, 
+    "encoding": "utf-8", 
     "country": "FIN", 
     "provider": "here", 
     "county": "Uusimaa", 
-    "state": "Etel\u00e4-Suomi", 
+    "state": "Etelä-Suomi", 
     "bbox": {
         "northeast": [
             60.3625, 
@@ -54,7 +55,7 @@ If you want to use your own `app_id` & `app_code`, you must register an app at t
             24.49933
         ]
     }, 
-    "address": "Espoo, Etel\u00e4-Suomi, Suomi", 
+    "address": "Espoo, Etelä-Suomi, Suomi", 
     "lat": 60.20678, 
     "lng": 24.65578, 
     "postal": "02770", 
