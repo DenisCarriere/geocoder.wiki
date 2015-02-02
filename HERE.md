@@ -1,21 +1,21 @@
-# Nokia
+# HERE
 
 Send a request to the geocode endpoint to find an address using a combination of
 country, state, county, city, postal code, district, street and house number.
-Using Geocoder you can retrieve Nokia's geocoded data from HERE Geocoding REST API.
+Using Geocoder you can retrieve geocoded data from the HERE Geocoder REST API.
 
 ## Python Example
 
 ```python
 >>> import geocoder # pip install geocoder
->>> g = geocoder.nokia('Ottawa, Ontario')
+>>> g = geocoder.here('Ottawa, Ontario')
 45.413140 -75.656703
 ...
 ```
-If you want to use your own `app_id` & `app_code`, you must register an app at the [Nokia Developer](https://developer.here.com/geocoder).
+If you want to use your own `app_id` & `app_code`, you must register an app at the [HERE Developer](https://developer.here.com/geocoder).
 
 ```python
->>> g = geocoder.nokia('Ottawa, Ontario', 
+>>> g = geocoder.here('Ottawa, Ontario', 
                     app_id='<YOUR APP ID>',
                     app_code='<YOUR APP CODE>')
 ```
@@ -54,19 +54,19 @@ If you want to use your own `app_id` & `app_code`, you must register an app at t
 
 # Debug
 ## Connection
-* URL: [Nokia](http://geocoder.api.here.com/6.2/geocode.json?searchtext=Kingston+Ontario&app_code=q7R__C774SunvWJDEiWbcA&app_id=6QqTvc3kUWsMjYi7iGRb&gen=4)
+* URL: [Nokia](http://geocoder.cit.api.here.com/6.2/geocode.json?searchtext=Kingston+Ontarioapp_id=DemoAppId01082013GAL&app_code=AJKnXv84fjrb0KIHawS0Tg&gen=8)
 * Status: OK
 * Status Code: 200
-* Parameter [app_code]: q7R__C774SunvWJDEiWbcA
+* Parameter [app_code]: AJKnXv84fjrb0KIHawS0Tg
 * Parameter [searchtext]: Kingston Ontario
-* Parameter [app_id]: 6QqTvc3kUWsMjYi7iGRb
+* Parameter [app_id]: DemoAppId01082013GAL
 * Parameter [gen]: 4
 
 ## JSON Attributes
 * status: OK
 * locality: Kingston
 * country: Canada
-* provider: Nokia
+* provider: HERE
 * county: Frontenac
 * bbox: {'northeast': {'lat': 44.47977, 'lng': -76.23425}, 'southwest': {'lat': 44.17775, 'lng': -76.71257}}
 * address: Kingston, ON, Canada
