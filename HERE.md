@@ -43,18 +43,18 @@ If you want to use your own `app_id` & `app_code`, you must register an app at t
 ## Parameters
 
 * :param location: Your search location you want geocoded.
-* :param app_code: (optional) use your own Application Code from Nokia.
-* :param app_id: (optional) use your own Application ID from Nokia.
+* :param app_code: (optional) use your own Application Code from HERE.
+* :param app_id: (optional) use your own Application ID from HERE.
 
 ## References
 
 * [GitHub Repo](https://github.com/DenisCarriere/geocoder)
 * [GitHub Wiki](https://github.com/DenisCarriere/geocoder/wiki)
-* [HERE Geocoding REST API](https://developer.here.com/rest-apis/documentation/geocoder)
+* [HERE Geocoder REST API](https://developer.here.com/rest-apis/documentation/geocoder)
 
 # Debug
 ## Connection
-* URL: [Nokia](http://geocoder.cit.api.here.com/6.2/geocode.json?searchtext=Kingston+Ontarioapp_id=DemoAppId01082013GAL&app_code=AJKnXv84fjrb0KIHawS0Tg&gen=8)
+* URL: [HERE](http://geocoder.cit.api.here.com/6.2/geocode.json?searchtext=Kingston+Ontarioapp_id=DemoAppId01082013GAL&app_code=AJKnXv84fjrb0KIHawS0Tg&gen=8)
 * Status: OK
 * Status Code: 200
 * Parameter [app_code]: AJKnXv84fjrb0KIHawS0Tg
