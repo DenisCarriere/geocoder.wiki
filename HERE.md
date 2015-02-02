@@ -26,12 +26,6 @@ If you want to use your own `app_id` & `app_code`, you must register an app at t
 - **app_code**: (optional) use your own Application Code from HERE.
 - **app_id**: (optional) use your own Application ID from HERE.
 
-## References
-
-* [GitHub Repo](https://github.com/DenisCarriere/geocoder)
-* [GitHub Wiki](https://github.com/DenisCarriere/geocoder/wiki)
-* [HERE Geocoder REST API](https://developer.here.com/rest-apis/documentation/geocoder)
-
 ## JSON Output
 
 ```json
@@ -63,3 +57,9 @@ If you want to use your own `app_id` & `app_code`, you must register an app at t
     "location": "Espoo, Finland"
 }
 ```
+
+## References
+
+* [GitHub Repo](https://github.com/DenisCarriere/geocoder)
+* [GitHub Wiki](https://github.com/DenisCarriere/geocoder/wiki)
+* [HERE Geocoder REST API](https://developer.here.com/rest-apis/documentation/geocoder)
