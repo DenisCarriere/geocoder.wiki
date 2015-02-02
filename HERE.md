@@ -54,7 +54,7 @@ If you want to use your own `app_id` & `app_code`, you must register an app at t
 
 # Debug
 ## Connection
-* URL: [HERE](http://geocoder.cit.api.here.com/6.2/geocode.json?searchtext=Kingston+Ontarioapp_id=DemoAppId01082013GAL&app_code=AJKnXv84fjrb0KIHawS0Tg&gen=8)
+* URL: [HERE](http://geocoder.cit.api.here.com/6.2/geocode.json?searchtext=Kingston+Ontario&app_id=DemoAppId01082013GAL&app_code=AJKnXv84fjrb0KIHawS0Tg&gen=8)
 * Status: OK
 * Status Code: 200
 * Parameter [app_code]: AJKnXv84fjrb0KIHawS0Tg
