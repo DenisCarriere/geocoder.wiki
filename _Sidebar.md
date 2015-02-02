@@ -14,7 +14,7 @@
 
 - **[Bing](https://github.com/DenisCarriere/geocoder/wiki/Bing)**
 
-- **[Nokia](https://github.com/DenisCarriere/geocoder/wiki/Nokia)**
+- **[HERE](https://github.com/DenisCarriere/geocoder/wiki/HERE)**
 
 - **[Yahoo](https://github.com/DenisCarriere/geocoder/wiki/Yahoo)**
 
