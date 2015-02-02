@@ -9,7 +9,7 @@ Using Geocoder you can retrieve geocoded data from the HERE Geocoder REST API.
 ```python
 >>> import geocoder # pip install geocoder
 >>> g = geocoder.here('Espoo, Finland')
-45.413140 -75.656703
+>>> g.json
 ...
 ```
 If you want to use your own `app_id` & `app_code`, you must register an app at the [HERE Developer](https://developer.here.com/geocoder).
