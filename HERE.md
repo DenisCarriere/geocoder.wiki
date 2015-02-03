@@ -1,3 +1,5 @@
+[<< Back to Home](http://deniscarriere.github.io/geocoder/)
+
 # HERE
 
 Send a request to the geocode endpoint to find an address using a combination of
