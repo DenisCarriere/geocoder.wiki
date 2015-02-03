@@ -12,12 +12,21 @@ Using Geocoder you can retrieve geocoded data from the HERE Geocoder REST API.
 >>> g.json
 ...
 ```
+
+## Using your own API Key
+
 If you want to use your own `app_id` & `app_code`, you must register an app at the [HERE Developer](https://developer.here.com/geocoder).
 
 ```python
 >>> g = geocoder.here('Espoo, Finland', 
                     app_id='<YOUR APP ID>',
                     app_code='<YOUR APP CODE>')
+```
+
+## Reverse Geocoding
+
+```python
+>>> g = geocoder.here('Espoo, Finland', method='reverse')
 ```
 
 ## Parameters
