@@ -1,4 +1,4 @@
-[<< Back to Home](https://github.com/DenisCarriere/geocoder/wiki/)
+[<< Back to Home](http://deniscarriere.github.io/geocoder/)
 
 # GeoJSON Support
 
