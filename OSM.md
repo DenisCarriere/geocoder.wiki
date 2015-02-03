@@ -1,3 +1,5 @@
+[<< Back to Home](http://deniscarriere.github.io/geocoder/)
+
 # OSM
 
 Nominatim (from the Latin, 'by name') is a tool to search OSM data by name 
@@ -8,90 +10,83 @@ Using Geocoder you can retrieve OSM's geocoded data from Nominatim.
 
 ```python
 >>> import geocoder # pip install geocoder
->>> g = geocoder.osm('<address>')
->>> g.lat, g.lng
-45.413140 -75.656703
+>>> g = geocoder.osm('Ottawa, ON')
+>>> g.json
 ...
 ```
 
-## Geocoder Attributes
+## Using your own OSM Server
 
-* address
-* bbox
-* country
-* lat
-* lng
-* locality
-* location
-* neighborhood
-* postal
-* provider
-* quality
-* route
-* state
-* status
-* street_number
-* suburb
+```python
+>>> g = geocoder.osm('11 Wall Street, New York', url='http://nominatim.openstreetmap.org/search')
+```
 
 ## Parameters
 
-* :param location: Your search location you want geocoded.
+* `location`: Your search location you want geocoded.
+* `url`: Custom OSM Server URL location
+
+## JSON output
+
+```python
+>>> g.json
+```
+
+```json
+{
+    "status": "OK", 
+    "city": "NYC", 
+    "confidence": 10, 
+    "neighborhood": "Southbridge Towers", 
+    "quality": "house", 
+    "encoding": "utf-8", 
+    "country": "United States of America", 
+    "osm_id": "2824828203", 
+    "provider": "osm", 
+    "county": "New York", 
+    "osm_type": "node", 
+    "state": "New York", 
+    "street": "Wall Street", 
+    "bbox": {
+        "northeast": [
+            40.7071907, 
+            -74.010815
+        ], 
+        "southwest": [
+            40.7070907, 
+            -74.010915
+        ]
+    }, 
+    "address": "11, Wall Street, Southbridge Towers, New York, NYC, New York, 10005, United States of America", 
+    "lat": "40.7071407", 
+    "ok": true, 
+    "lng": "-74.010865", 
+    "postal": "10005", 
+    "housenumber": "11", 
+    "location": "11 Wall street, New York"
+}
+```
+## OSM output
+
+```python
+>>> g.osm
+```
+
+```json
+{
+    "addr:housenumber": "11", 
+    "addr:postal": "10005", 
+    "addr:city": "NYC", 
+    "addr:state": "New York", 
+    "y": "40.7071407", 
+    "x": "-74.010865", 
+    "addr:country": "United States of America", 
+    "addr:street": "Wall Street"
+}
+```
 
 ## References
 
 * [GitHub Repo](https://github.com/DenisCarriere/geocoder)
 * [GitHub Wiki](https://github.com/DenisCarriere/geocoder/wiki)
 * [Nominatim](http://wiki.openstreetmap.org/wiki/Nominatim)
-
-# Debug
-## Connection
-* URL: [Osm](http://nominatim.openstreetmap.org/search?q=453+Booth+Street%2C+Ottawa&limit=1&addressdetails=1&format=json)
-* Status: OK
-* Status Code: 200
-* Parameter [q]: 453 Booth Street, Ottawa
-* Parameter [addressdetails]: 1
-* Parameter [limit]: 1
-* Parameter [format]: json
-
-## JSON Attributes
-* status: OK
-* neighborhood: Centretown
-* street_number: 453
-* locality: Ottawa
-* country: Canada
-* route: Booth Street
-* provider: OSM
-* suburb: Glebe
-* state: Ontario
-* bbox: {'northeast': {'lat': 45.4049186706543, 'lng': -75.7076110839844}, 'southwest': {'lat': 45.404914855957, 'lng': -75.7076187133789}}
-* address: 453, Booth Street, Centretown, Glebe, Ottawa, Ontario, K1R6X6, Canada
-* lat: 45.4049164875
-* lng: -75.7076149625
-* postal: K1R6X6
-* quality: house
-* location: 453 Booth Street, Ottawa
-
-## Provider's Attributes
-* place_id: 114794649
-* address-neighbourhood: Centretown
-* osm_id: 829651479
-* display_name: 453, Booth Street, Centretown, Glebe, Ottawa, Ontario, K1R6X6, Canada
-* address-country_code: ca
-* lon: -75.7076149625
-* address-postcode: K1R6X6
-* address-country: Canada
-* type: house
-* address-state: Ontario
-* importance: 0.421
-* address-house_number: 453
-* address-road: Booth Street
-* licence: Data © OpenStreetMap contributors, ODbL 1.0. http://www.openstreetmap.org/copyright
-* lat: 45.4049164875
-* class: place
-* boundingbox-1: 45.4049186706543
-* boundingbox-0: 45.404914855957
-* boundingbox-3: -75.7076110839844
-* boundingbox-2: -75.7076187133789
-* address-suburb: Glebe
-* osm_type: node
-* address-city: Ottawa
