@@ -34,6 +34,7 @@ If you want to use your own `app_id` & `app_code`, you must register an app at t
 - `location`: Your search location you want geocoded.
 - `app_code`: (optional) use your own Application Code from HERE.
 - `app_id`: (optional) use your own Application ID from HERE.
+- `method`: (optional) default=geocode, reverse
 
 ## JSON Output
 
