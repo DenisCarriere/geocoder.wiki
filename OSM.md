@@ -27,65 +27,6 @@ Using Geocoder you can retrieve OSM's geocoded data from Nominatim.
 * `location`: Your search location you want geocoded.
 * `url`: Custom OSM Server URL location
 
-## JSON output
-
-```python
->>> g.json
-```
-
-```json
-{
-    "status": "OK", 
-    "city": "NYC", 
-    "confidence": 10, 
-    "neighborhood": "Southbridge Towers", 
-    "quality": "house", 
-    "encoding": "utf-8", 
-    "country": "United States of America", 
-    "osm_id": "2824828203", 
-    "provider": "osm", 
-    "county": "New York", 
-    "osm_type": "node", 
-    "state": "New York", 
-    "street": "Wall Street", 
-    "bbox": {
-        "northeast": [
-            40.7071907, 
-            -74.010815
-        ], 
-        "southwest": [
-            40.7070907, 
-            -74.010915
-        ]
-    }, 
-    "address": "11, Wall Street, Southbridge Towers, New York, NYC, New York, 10005, United States of America", 
-    "lat": "40.7071407", 
-    "ok": true, 
-    "lng": "-74.010865", 
-    "postal": "10005", 
-    "housenumber": "11", 
-    "location": "11 Wall street, New York"
-}
-```
-## OSM output
-
-```python
->>> g.osm
-```
-
-```json
-{
-    "addr:housenumber": "11", 
-    "addr:postal": "10005", 
-    "addr:city": "NYC", 
-    "addr:state": "New York", 
-    "y": "40.7071407", 
-    "x": "-74.010865", 
-    "addr:country": "United States of America", 
-    "addr:street": "Wall Street"
-}
-```
-
 ## References
 
 * [GitHub Repo](https://github.com/DenisCarriere/geocoder)
