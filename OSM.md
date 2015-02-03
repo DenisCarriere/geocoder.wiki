@@ -10,7 +10,7 @@ Using Geocoder you can retrieve OSM's geocoded data from Nominatim.
 
 ```python
 >>> import geocoder # pip install geocoder
->>> g = geocoder.osm('Ottawa, ON')
+>>> g = geocoder.osm('11 Wall Street, New York')
 >>> g.json
 ...
 ```
