@@ -18,7 +18,8 @@ Using Geocoder you can retrieve OSM's geocoded data from Nominatim.
 ## Using your own OSM Server
 
 ```python
->>> g = geocoder.osm('11 Wall Street, New York', url='http://nominatim.openstreetmap.org/search')
+>>> g = geocoder.osm('11 Wall Street, New York', 
+                  url='http://nominatim.openstreetmap.org/search')
 ```
 
 ## Parameters
