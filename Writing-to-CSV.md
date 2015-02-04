@@ -1,4 +1,4 @@
-#Writting to CSV
+#Writing to CSV
 
 ```python
 import geocoder
