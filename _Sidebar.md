@@ -10,7 +10,7 @@
 
 - **[OpenCage](https://github.com/DenisCarriere/geocoder/wiki/OpenCage)**
 
-- **[OSM](https://github.com/DenisCarriere/geocoder/wiki/OSM)**
+- **[OpenStreetMap](https://github.com/DenisCarriere/geocoder/wiki/OpenStreetMap)**
 
 - **[Bing](https://github.com/DenisCarriere/geocoder/wiki/Bing)**
 
