@@ -54,7 +54,7 @@ Using Geocoder you can retrieve OSM's geocoded data from Nominatim.
             -74.010915
         ]
     }, 
-    "address": "11, Wall Street, Southbridge Towers, New York, NYC, New York, 10005, United States of America", 
+    "address": "11, Wall Street, Southbridge Towers...", 
     "lat": "40.7071407", 
     "ok": true, 
     "lng": "-74.010865", 
