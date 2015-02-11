@@ -30,7 +30,7 @@ import geocoder
 import csv
 
 rows = []
-fieldnames = ['location', 'extra', 'lat', 'lng', 'housenumber', 'street', 'state', 'country']
+fieldnames = ['location', 'extra', 'lat', 'lng', 'state', 'country']
 
 with open('locations.csv') as f:
     reader = csv.DictReader(f)
