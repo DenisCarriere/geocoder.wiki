@@ -19,11 +19,11 @@ with open('test.csv', 'wb') as f:
 
 The CSV file used for **locations.csv**.
 
-| location    | extra     |
+| location    | extra      |
 |-------------|-----------|
 | Canada      | best      |
-| Australia   | ok        |
-| Venezuela   | unknown   |
+| Australia   | amazing   |
+| Venezuela   | awesome   |
 
 ```python
 import geocoder
