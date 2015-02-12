@@ -1,4 +1,4 @@
-#Writing to CSV
+# Geocoding to CSV
 
 ## Single Address
 
@@ -6,7 +6,7 @@
 import geocoder
 import csv
 
-g = geocoder.arcgis('Avenida da Republica, Lisboa')
+g = geocoder.bing('Avenida da Republica, Lisboa')
 
 with open('test.csv', 'wb') as f:
     writer = csv.DictWriter(f, fieldnames=g.fieldnames)
