@@ -19,6 +19,9 @@ with open('test.csv', 'wb') as f:
 
 The CSV file used for **locations.csv**.
 
+Using `delimiter` for parsing a CSV might include `<\t> <;> <|> <,>`
+
+
 | location    | extra      |
 |-------------|-----------|
 | Canada      | best      |
@@ -33,7 +36,7 @@ rows = []
 fieldnames = ['location', 'extra', 'lat', 'lng', 'state', 'country']
 
 with open('locations.csv') as f:
-    reader = csv.DictReader(f)
+    reader = csv.DictReader(f, delimiter=';')
     for line in reader:
         g = geocoder.google(line['location'])
 
