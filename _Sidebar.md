@@ -4,8 +4,6 @@
 
 - **[CLI](https://github.com/DenisCarriere/geocoder/wiki/CLI)**
 
-- **[Examples](https://github.com/DenisCarriere/geocoder/wiki/Examples)**
-
 ### Providers
 
 - **[OpenCage](https://github.com/DenisCarriere/geocoder/wiki/OpenCage)**
