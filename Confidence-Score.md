@@ -16,14 +16,17 @@ Confidence is calculated by measuring the distance in kilometres between the Sou
 
 Please note, you can supply the optional min_confidence parameter (see below).
 
-- `10` - less than 0.25 km distance
-- `9` - less than 0.5 km distance
-- `8` - less than 1 km distance
-- `7` - less than 5 km distance
-- `6` - less than 7.5 km distance
-- `5` - less than 10 km distance
-- `4` - less than 15 km distance
-- `3` - less than 20 km distance
-- `2` - less than 25 km distance
-- `1` - 25 km or greater distance
-- `0` - unable to determine a bounding box
+|Score |       Description          |
+|:----:|:---------------------------|
+| 10   | less than 0.25 km distance |
+| 9    | less than 0.5 km distance  |
+| 8    | less than 1 km distance    |
+| 7    | less than 5 km distance    |
+| 6    | less than 7.5 km distance  |
+| 5    | less than 10 km distance   |
+| 4    | less than 15 km distance   |
+| 3    | less than 20 km distance   |
+| 2    | less than 25 km distance   |
+| 1    | 25 km or greater distance  |
+| 0    | unable to determine a bounding box|
+
