@@ -1,3 +1,5 @@
-Geocoder documentation has been moved to:
+# Geocoder
+
+Documentation has been moved to:
 
 https://geocoder.readthedocs.org/
